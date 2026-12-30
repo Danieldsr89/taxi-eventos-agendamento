@@ -1,0 +1,105 @@
+.wrap_header > .btn_orcamento {
+    display: inline-block;
+    color: #ffffff;
+    list-style: none;
+    text-decoration: none;
+    border: 2px solid green;
+    padding: 15px 10px;
+    border-radius: 10px;
+    background-color: #16A34A;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.wrap_header > .btn_orcamento:hover {
+  background-color: #16A34A;
+  transform: translateY(-1px);
+}
+
+.wrap_header > .logo_area > .icone_header{
+    height: 75px;
+    width: auto;
+    display: block;
+}
+
+.wrap_header img {
+    height: 70px;
+    width: auto;    
+    border-radius: 5px;
+    transition: transform 0.7s ease;
+    transform-style: preserve-3d;
+}
+
+.wrap_header img:hover {
+    transform: perspective(500px) rotateY(360deg);
+}
+
+.hero {
+    position: relative;
+    min-height: 85vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.hero_img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: 0;
+}
+
+.wrap_hero {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero_text h1{
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    color: #F8FAFC;
+}
+
+.hero_text > p{
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.55;
+  max-width: 55ch;
+  color: #E2E8F0;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+}
+
+.btn_hero {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: 6px;
+  background-color: #22C55E;
+  color: #052E16;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn_hero:hover {
+  background-color: #16A34A;
+  transform: translateY(-1px);
+}
+
+
